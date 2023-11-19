@@ -1,0 +1,29 @@
+{
+  "name": "crdt-latex-scratchpad-web",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local-first collaborative Markdown and LaTeX editor built on Yjs.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start -p 3000",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "katex": "0.16.11",
+    "next": "14.2.35",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "y-indexeddb": "9.0.12",
+    "yjs": "13.6.20"
+  },
+  "devDependencies": {
+    "@types/katex": "^0.16.7",
+    "@types/node": "22.7.5",
+    "@types/react": "18.3.11",
+    "@types/react-dom": "18.3.0",
+    "typescript": "5.6.3",
+    "vitest": "2.1.3"
+  }
+}
